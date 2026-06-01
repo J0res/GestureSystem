@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="true" />
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Sign_language"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".fragments.FullscreenGestureActivity"
+            android:exported="false" />
+        <activity android:name=".fragments.TestRecognitionActivity"
+            android:exported="false"/>
+        <activity
+            android:name=".fragments.TestImageActivity"
+            android:exported="false" />
+        <activity
+            android:name=".fragments.TestInputActivity"
+            android:exported="false" />
+        <activity
+            android:name=".fragments.TestActivity"
+            android:exported="false" />
+        <activity
+            android:name=".fragments.ListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".fragments.LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".fragments.SignUpActivity"
+            android:exported="false" />
+        <activity
+            android:name=".fragments.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:windowSoftInputMode="adjustPan"
+            android:exported="false" />
+    </application>
+
+</manifest>

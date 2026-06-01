@@ -1,0 +1,23 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@android:id/background">
+        <shape
+            android:shape="ring"
+            android:useLevel="false"
+            android:thickness="12dp">
+
+            <solid android:color="#D3D3D3"/>
+        </shape>
+    </item>
+
+    <item android:id="@android:id/progress">
+        <shape
+            android:shape="ring"
+            android:useLevel="true"
+            android:thickness="12dp">
+
+            <solid android:color="@color/progress_fon"/>
+        </shape>
+    </item>
+
+</layer-list>

@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sign_language</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="language">KG</string>
+    <string name="name_language_ru">Орусча</string>
+    <string name="name_language_ky">Кыргызча</string>
+    <!-- Data -->
+    <string name="user_name">Колдонуучу</string>
+    <string name="password">Сырcөз</string>
+    <string name="email">Email</string>
+    <string name="name">Аты</string>
+    <string name="phone_number">Телефон номери</string>
+    <string name="level">Деңгээл</string>
+    <string name="numLevel">1</string>
+    <!-- Data -->
+    <!-- Login -->
+    <string name="hello_login">Салам кайтып!</string>
+    <string name="text_login">Улантуу үчүн кириңиз</string>
+    <string name="forgot_password_login">Сырсөздү унутум?</string>
+    <string name="enter_login">Кирүү</string>
+    <string name="signup_login">Жок аккаунт? Катталуу</string>
+    <string name="check_your_email">Электрондук почтаңызды текшериңиз</string>
+    <string name="unable_to_send_failed">Жөнөтүү болбой калды, ката кетти</string>
+    <string name="enter_your_registered_email">Катталган электрондук почта дарегиңизди киргизиңиз</string>
+    <string name="enter_your_email_address">Электрондук почта дарегиңизди киргизиңиз:</string>
+    <string name="cancel">Айынуу</string>
+    <string name="reset">Кайтаруу</string>
+    <string name="enter_email_username">Электрондук почта / колдонуучунун аты</string>
+    <!-- Login -->
+    <!-- Signup -->
+    <string name="hello_signup">Кош келиңиздер!</string>
+    <string name="text_signup">Жаңы саякатыңызды баштоо үчүн катталыңыз</string>
+    <string name="confirm_password">Сырсөздү ырастоо</string>
+    <string name="enter_signup">Катталуу</string>
+    <string name="login_signup">Аккаунтуңуз барбы? Кирүү</string>
+    <!-- Signup -->
+    <!-- Menu -->
+    <string name="education">Билим</string>
+    <string name="dictionary">Сөздүк</string>
+    <string name="account">Аккаунт</string>
+    <string name="find">Издөө…</string>
+    <!-- Menu -->
+    <!-- Error_login_signup -->
+    <string name="empty">Толтурулган болушу керек</string>
+    <string name="incorrect_password">Сырсөз жараксыз</string>
+    <string name="name_words">Аты тамгаларды гана камтышы керек</string>
+    <string name="name_small">Аты өтө кыска"</string>
+    <string name="name_long">Аты өтө узун</string>
+    <string name="whitespace">Боштуктарга жол берилбейт</string>
+    <string name="username_words_numbers">Колдонуучунун аты тамгаларды жана сандарды гана камтышы мүмкүн</string>
+    <string name="username_long">Колдонуучунун аты өтө узун</string>
+    <string name="username_small">Колдонуучу аты өтө кыска</string>
+    <string name="incorrect_email">Туура эмес дарек</string>
+    <string name="incomplete_number">Толук эмес номери</string>
+    <string name="incorrect_phone">Жараксыз номер</string>
+    <string name="password_words">Сырсөз жок дегенде бир тамганы камтышы керек</string>
+    <string name="password_numbers">Сырсөз жок дегенде бир цифраны камтышы керек</string>
+    <string name="password_spec">Сырсөз белгилердин жок дегенде бирин камтышы керек: *#$^&amp;+=</string>
+    <string name="password_small">Сырсөз кеминде 8 белгиден турушу керек</string>
+    <string name="password_long">Сырсөз өтө узун</string>
+    <string name="password_format">"Сырсөз форматы туура эмес"</string>
+    <string name="failed_register">Катталбай калды</string>
+    <string name="incorrect_data">Жараксыз маалымат</string>
+    <string name="account_exists">Мындай колдонуучу жок</string>
+    <string name="data_not_update">Маалыматтар жаңыртылган жок</string>
+    <string name="image_not_loaded">Сүрөт жүктөлгөн жок</string>
+    <string name="no_gestures_videos">Жаңдоолор же видеолор жок</string>
+    <string name="no_internet_connection">Интернет байланышы жок</string>
+    <!-- Error_login_signup -->
+    <!-- Success_login_signup -->
+    <string name="account_success">Аккаунт катталды!</string>
+    <string name="data_updated">Маалыматтар жаңыртылды!</string>
+    <!-- Success_login_signup -->
+    <!-- Update -->
+    <string name="update">Жаңыртуу</string>
+    <string name="save">Сактоо</string>
+    <string name="logout">Чыгуу</string>
+    <string name="choose_language">Тилди тандоо</string>
+    <string name="feedback">Кайтарым байланыш</string>
+    <string name="no_results_found">Жыйынтыгы табылган жок</string>
+    <string name="evaluation">Баа (%)</string>
+    <string name="test">Тест</string>
+    <string name="vibration">Титирөө</string>
+    <string name="send_feedback">Пикир жөнөтүү…</string>
+    <string name="dear_team">Урматтуу команда, </string>
+    <string name="no_email_clients_installed">Электрондук почта кардарлары орнотулган эмес.</string>
+
+    <string name="user_account">Каттоо эсеби</string>
+    <string name="test_results">Тесттин упайлары</string>
+    <string name="settings">Тескөөлөр</string>
+    <string name="support">Колдоо</string>
+    <!-- Update -->
+    <!-- Levels -->
+    <string name="name_topic">Алиппе</string>
+    <string name="alphabet">Алиппе</string>
+    <string name="all_test">Алиппе:0</string>
+    <string name="go_test">Тестке өтүү</string>
+    <string name="choice">Жаңдоонун атын көрсөтүңүз</string>
+    <string name="time">0:15</string>
+    <string name="count"> | </string>
+    <string name="next_question">Кийинки суроо</string>
+    <string name="finish">Бүтүрүү</string>
+    <string name="percent">0%</string>
+    <string name="result_test">Тесттин жыйынтыгы</string>
+    <string name="count_answer_correct">Туура жооптордун саны:</string>
+    <string name="count_answer_wrong">Туура эмес жооптордун саны:</string>
+    <string name="count_answer_time_finish">Жоопсуз жооптордун саны:</string>
+    <string name="again">Кайрадан</string>
+    <string name="menu">Башкы меню</string>
+    <string name="check">Текшерүү</string>
+    <string name="correct_answer_print">Туура жооп!</string>
+    <string name="correct_wrong_print">Туура эмес жооп!</string>
+    <string name="inputTest">Жаңдоонун атын жазыңыз…</string>
+    <string name="test_name_title">Жаңдонун аталышы:</string>
+    <string name="test_print_title">Жаңдоонун аталышы:</string>
+    <string name="time_up">Убакыт бүттү!</string>
+    <string name="Category">Категория:</string>
+    <string name="exit">Чыгуу?</string>
+    <string name="text_exit">Эгер сиз тесттен чыксаңыз, анда натыйжалар жоголот. Чын эле чыккыңыз келеби?</string>
+    <string name="resume">Улантуу</string>
+    <string name="level_up">Сиздин деңгээл көтөрүлдү!</string>
+
+    <string name="back">Артка</string>
+    <string name="yes">Ооба</string>
+    <string name="Test_format">Тесттин форматы</string>
+    <string name="Quiz">Суроолор</string>
+    <string name="Choose_an_answer">Жоопту тандаңыз</string>
+    <string name="Write_an_answer">Жоопту жазыңыз</string>
+    <string name="Description_of_the_image">Сүрөттүн сүрөттөлүшү</string>
+    <string name="Description_test_1">Бул тестте, жаңсоонун визуализациясы берилген, сизге төрт жооп варианты берилет, туурасын тандоо керек.\nАр бир суроого убакыт чектелүү.\nБул тестти баштоону каалайсызбы?</string>
+    <string name="Description_test_2">Бул тестте, жаңсоонун аталышы берилген, сизге визуалдаштыруунун эки варианты берилет, туурасын тандоо керек.\nАр бир суроого убакыт чектелүү.\nБул тестти баштоону каалайсызбы?</string>
+    <string name="Description_test_3">Бул тестте, жаңсоонун визуализациясы берилген, жоопту өзүңүз киргизишиңиз керек.\nАр бир суроого убакыт чектелүү.\nБул тестти баштоону каалайсызбы?</string>
+
+    <string name="Description_search">"Сөздүк" бөлүмүндө жаңсоону аталышы же категориясы боюнча таба аласыз. Бул жетиштүү, издөө жаатындагы аларды киргизүү.\nМисалы: А (Алиппе)</string>
+
+    <string name="ok">Жарайт</string>
+    <string name="Description_hints">Экранда жаңсоонун картасы жана анын сүрөттөлүшү көрсөтүлөт.\nКийинки жаңсоону көрүү үчүн экранды таптап, манжаңызды оңдон солго, ал эми мурунку жаңсоону солдон оңго жылдырыңыз.</string>
+    <string name="Hints">Кеңеш</string>
+    <!-- Levels -->
+
+    <string name="error_loading_user">Дайындарды жүктөө катасы</string>
+    <string name="email_exists">Мындай почта бар</string>
+    <string name="weak_password">Алсыз пароль</string>
+    <string name="database_error">Маалымат базасы</string>
+
+    <string name="user_not_found">Колдонуучу табылган жок</string>
+    <string name="failed_login">Кирүү каталары</string>
+
+    <string name="topic_locked">Тема бөгөттөлгөн</string>
+
+    <string name="topic_Alphabet">Алиппе</string>
+    <string name="topic_Numbers">Сандар</string>
+    <string name="topic_Family">Үй-бүлө</string>
+    <string name="topic_Pronouns">Ат атооч</string>
+    <string name="topic_Question_words">Суроо сөздөр</string>
+    <string name="topic_Basic_verbs">Этиш</string>
+    <string name="topic_Greetings">Учурашуу</string>
+
+    <string name="qualifying_tests">Тестти тандаңыз</string>
+
+    <string name="test_quiz">Тест</string>
+    <string name="test_quiz_desc">Жаңдоо билимин текшерүү</string>
+    <string name="test_choice">Жоопту тандоо</string>
+    <string name="test_choice_desc">Туура жаңдоону тандаңыз</string>
+    <string name="test_input">Жооп терүү</string>
+    <string name="test_input_desc">Жаңдоонун атын жазыңыз</string>
+    <string name="attempts_print">Аракет</string>
+    <string name="search_by_namе">Аталышы боюнча издөө</string>
+    <string name="search_by_category">Категория боюнча издөө</string>
+    <string name="no_available_themes">Темалар жок</string>
+    <string name="theme_not_found">Ката: тема табылган жок</string>
+    <string name="no_data_available">Маалымат жок</string>
+
+    <string name="no_gestures_found">Жаңдоолор табылган жок</string>
+    <string name="download_error">Жүктөө катасы</string>
+    <string name="not_enough_data">Бул тест үчүн жаңдоолор жетишсиз</string>
+    <string name="Mode_life">Жашоо</string>
+    <string name="camera">Камера</string>
+    <string name="gesture_hello">салам</string>
+    <string name="gesture_zero">нөл</string>
+    <string name="gesture_bye">пока</string>
+    <string name="gesture_count">саноо</string>
+    <string name="gesture_one">бир</string>
+    <string name="gesture_two">эки</string>
+    <string name="camera_permission_required">Камеранын уруксаты талап кылынат</string>
+    <string name="connecting...">🟡 Кошулуу...</string>
+    <string name="connected">🟢 Туташты</string>
+    <string name="disconnected">🔴 Байланышты үзүү</string>
+    <string name="error_camera">Бузулуу</string>
+    <string name="show">Көрсөтүү:</string>
+    <string name="clear">Тазалоо</string>
+    <string name="undo">Чыгаруу</string>
+    <string name="switch_camera">Которуу</string>
+    <string name="test_recognition">Таануу</string>
+    <string name="test_recognition_desc">Камера менен жаңдоону таануу</string>
+    <string name="gesture_three">үч</string>
+    <string name="gesture_four">төрт</string>
+    <string name="gesture_five">беш</string>
+    <string name="gesture_six">"алты "</string>
+    <string name="gesture_seven">жети</string>
+    <string name="gesture_eight">"сегиз "</string>
+    <string name="gesture_nine">тогуз</string>
+
+</resources>

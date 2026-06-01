@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:padding="20dp"
+    android:background="@drawable/item_theme_rounded">
+
+    <TextView
+        android:id="@+id/title_hints"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="@string/Hints"
+        android:textSize="20sp"
+        android:textColor="@color/black"
+        android:fontFamily="@font/neris"
+        android:gravity="center"
+
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <ImageView
+        android:id="@+id/move_image"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_marginTop="16dp"
+        android:padding="10dp"
+        android:background="@drawable/item_theme_rounded_gesture"
+        android:scaleType="centerCrop"
+
+        app:layout_constraintTop_toBottomOf="@id/title_hints"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/move_description"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="@color/black"
+        android:fontFamily="@font/kurale"
+        android:textSize="16sp"
+        android:gravity="center"
+
+        app:layout_constraintTop_toBottomOf="@id/move_image"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <Button
+        android:id="@+id/ok_button"
+        android:layout_width="250dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="16dp"
+        android:text="@string/ok"
+        android:fontFamily="@font/kurale"
+
+        app:layout_constraintTop_toBottomOf="@id/move_description"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+
+    app:cardCornerRadius="12dp"
+    app:cardElevation="6dp"
+    app:cardUseCompatPadding="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <ImageView
+            android:id="@+id/topicsImageList"
+            android:layout_width="0dp"
+            android:layout_height="160dp"
+            android:scaleType="fitCenter"
+            android:padding="8dp"
+            android:background="@drawable/item_theme_rounded_gesture"
+            android:src="@drawable/icon"
+
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <ImageView
+            android:id="@+id/lockIcon"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@drawable/baseline_lock_24"
+            android:visibility="gone"
+
+            app:layout_constraintTop_toTopOf="@id/topicsImageList"
+            app:layout_constraintEnd_toEndOf="@id/topicsImageList"
+            android:layout_margin="8dp"/>
+
+        <TextView
+            android:id="@+id/topicsPositionList"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+
+            app:layout_constraintTop_toBottomOf="@id/topicsImageList"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/topicsTitleList"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/alphabet"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            android:fontFamily="@font/neris"
+            android:maxLines="2"
+
+            app:layout_constraintTop_toBottomOf="@id/topicsImageList"
+            app:layout_constraintStart_toEndOf="@id/topicsPositionList"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="8dp"/>
+
+        <ProgressBar
+            android:id="@+id/topicProgressBarResult"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="0dp"
+            android:layout_height="8dp"
+            android:max="100"
+
+            app:layout_constraintTop_toBottomOf="@id/topicsTitleList"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/topicsEstimationList"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"/>
+
+        <TextView
+            android:id="@+id/topicsEstimationList"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0%"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+
+            app:layout_constraintTop_toTopOf="@id/topicProgressBarResult"
+            app:layout_constraintBottom_toBottomOf="@id/topicProgressBarResult"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "617931669430",
+    "project_id": "sign-language-ea50d",
+    "storage_bucket": "sign-language-ea50d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:617931669430:android:f32119ecc9bc8b9b7e0b17",
+        "android_client_info": {
+          "package_name": "com.example.sign_language"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5E0PczoVSFYSw9HWP8fINxgDRHZhjNeM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

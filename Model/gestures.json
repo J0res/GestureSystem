@@ -1,0 +1,17 @@
+{
+  "One": {
+    "required_hands": 1
+  },
+  "Two": {
+    "required_hands": 1
+  },
+  "Six": {
+    "required_hands": 2
+  },
+  "Five": {
+    "required_hands": 1
+  },
+  "Three": {
+    "required_hands": 1
+  }
+}

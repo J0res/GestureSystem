@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <ImageButton
+        android:id="@+id/btn_back"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/item_theme_rounded"
+        android:src="@drawable/baseline_keyboard_arrow_left_24"
+        android:contentDescription="@string/back"
+
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <ImageButton
+        android:id="@+id/btn_hints"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/item_theme_rounded"
+        android:src="@drawable/baseline_help_outline_24"
+        android:contentDescription="hints"
+
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <TextView
+        android:id="@+id/name_topic"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="8dp"
+
+        android:text="@string/alphabet"
+        android:textColor="@color/black"
+        android:textSize="22sp"
+        android:fontFamily="@font/neris"
+        android:gravity="center"
+        android:maxLines="1"
+        android:ellipsize="end"
+
+        app:layout_constraintStart_toEndOf="@id/btn_back"
+        app:layout_constraintEnd_toStartOf="@id/btn_hints"
+        app:layout_constraintTop_toTopOf="@id/btn_back"
+        app:layout_constraintBottom_toBottomOf="@id/btn_back"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/listRecyclerview"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+
+        android:paddingHorizontal="12dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="90dp"
+        android:clipToPadding="false"
+
+        app:layout_constraintTop_toBottomOf="@id/btn_back"
+        app:layout_constraintBottom_toTopOf="@id/btn_test"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/emptyText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:text="@string/no_gestures_found"
+        android:textColor="@color/black"
+        android:textSize="18sp"
+        android:fontFamily="@font/kurale"
+        android:visibility="gone"
+
+        app:layout_constraintTop_toTopOf="@id/listRecyclerview"
+        app:layout_constraintBottom_toBottomOf="@id/listRecyclerview"
+        app:layout_constraintStart_toStartOf="@id/listRecyclerview"
+        app:layout_constraintEnd_toEndOf="@id/listRecyclerview"/>
+
+    <ProgressBar
+        android:id="@+id/ListProgressbar"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:visibility="gone"
+
+        app:layout_constraintTop_toTopOf="@id/listRecyclerview"
+        app:layout_constraintBottom_toBottomOf="@id/listRecyclerview"
+        app:layout_constraintStart_toStartOf="@id/listRecyclerview"
+        app:layout_constraintEnd_toEndOf="@id/listRecyclerview"/>
+
+    <Button
+        android:id="@+id/btn_test"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+
+        android:text="@string/go_test"
+        android:textSize="18sp"
+        android:fontFamily="@font/neris"
+        android:textColor="@color/black"
+
+        android:background="@drawable/item_theme_rounded"
+        android:backgroundTint="@color/lavender"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

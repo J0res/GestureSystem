@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sign_language</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="language">RU</string>
+    <string name="name_language_ru">Русcкий</string>
+    <string name="name_language_ky">Кыргызский</string>
+    <!-- Data -->
+    <string name="user_name">Имя пользователя</string>
+    <string name="password">Пароль</string>
+    <string name="email">Email</string>
+    <string name="name">Имя</string>
+    <string name="phone_number">Номер телефона</string>
+    <string name="level">Уровень</string>
+    <string name="numLevel">1</string>
+    <!-- Data -->
+    <!-- Login -->
+    <string name="hello_login">Привет с возвращением!</string>
+    <string name="text_login">Войдите, чтобы продолжить</string>
+    <string name="forgot_password_login">Забыл пароль?</string>
+    <string name="enter_login">Войти</string>
+    <string name="signup_login">Нет аккаунта? Зарегистрироваться</string>
+    <string name="check_your_email">Проверьте свою электронную почту</string>
+    <string name="unable_to_send_failed">Не удалось отправить, произошел сбой</string>
+    <string name="enter_your_registered_email">Введите свой зарегистрированный адрес электронной почты</string>
+    <string name="enter_your_email_address">Введите свой адрес электронной почты:</string>
+    <string name="cancel">Отмена</string>
+    <string name="reset">Сброс</string>
+    <string name="enter_email_username">Электронная почта / имя пользователя</string>
+    <!-- Login -->
+    <!-- Signup -->
+    <string name="hello_signup">Добро пожаловать</string>
+    <string name="text_signup">Зарегистрируйтесь, чтобы начать свое новое путешествие</string>
+    <string name="confirm_password">Подтвердите пароль</string>
+    <string name="enter_signup">Зарегистрироваться</string>
+    <string name="login_signup">У вас уже есть аккаунт? Войти</string>
+    <!-- Signup -->
+    <!-- Menu -->
+    <string name="education">Образование</string>
+    <string name="dictionary">Словарь</string>
+    <string name="account">Аккаунт</string>
+    <string name="find">Поиск…</string>
+    <!-- Menu -->
+    <!-- Error_login_signup -->
+    <string name="empty">Поле не может быть пустым</string>
+    <string name="incorrect_password">Неверный пароль</string>
+    <string name="name_words">Имя должно содержать только буквы</string>
+    <string name="name_small">Имя слишком короткое"</string>
+    <string name="name_long">Имя слишком длинное</string>
+    <string name="whitespace">Пробелы не допускаются</string>
+    <string name="username_words_numbers">Имя пользователя может содержать только буквы и цифры</string>
+    <string name="username_long">Имя пользователя слишком длинное</string>
+    <string name="username_small">Имя пользователя слишком короткое</string>
+    <string name="incorrect_email">Неверный адрес</string>
+    <string name="incomplete_number">Неполный номер</string>
+    <string name="incorrect_phone">Неверный номер</string>
+    <string name="password_words">Пароль должен содержать хотя бы одну букву</string>
+    <string name="password_numbers">Пароль должен содержать хотя бы одну цифру</string>
+    <string name="password_spec">Пароль должен содержать хотя бы один из символов: *#$^&amp;+=</string>
+    <string name="password_small">Пароль должен содержать не менее 8 символов</string>
+    <string name="password_long">Пароль слишком длинный</string>
+    <string name="password_format">Неверный формат пароля</string>
+    <string name="failed_register">Не удалось зарегистрироваться</string>
+    <string name="incorrect_data">Неверный данные</string>
+    <string name="account_exists">Такого пользователя не существует</string>
+    <string name="data_not_update">Данные не обновлены</string>
+    <string name="image_not_loaded">Изображение не загружено</string>
+    <string name="no_gestures_videos">Нет доступных жестов или видео</string>
+    <string name="no_internet_connection">Отсутствует интернет соединение</string>
+    <!-- Error_login_signup -->
+    <!-- Success_login_signup -->
+    <string name="account_success">Аккаунт зарегистрирован!</string>
+    <string name="data_updated">Данные обновлены!</string>
+    <!-- Success_login_signup -->
+    <!-- Update -->
+    <string name="update">Обновить</string>
+    <string name="save">Сохранить</string>
+    <string name="logout">Выход</string>
+    <string name="choose_language">Выбрать язык</string>
+    <string name="feedback">Обратная связь</string>
+    <string name="no_results_found">Результаты не найдены</string>
+    <string name="evaluation">Оценка (%)</string>
+    <string name="test">Тест</string>
+    <string name="vibration">Вибрация</string>
+    <string name="send_feedback">Отправить отзыв…</string>
+    <string name="dear_team">Дорогая команда, </string>
+    <string name="no_email_clients_installed">Почтовые клиенты не установлены.</string>
+
+    <string name="user_account">Учетная запись</string>
+    <string name="test_results">Результаты тестов</string>
+    <string name="settings">Настройки</string>
+    <string name="support">Поддержка</string>
+    <!-- Update -->
+    <!-- Levels -->
+    <string name="name_topic">Алфавит</string>
+    <string name="alphabet">Алфавит</string>
+    <string name="all_test">Алиппе:0</string>
+    <string name="go_test">Перейти к тесту</string>
+    <string name="choice">Укажите название жеста</string>
+    <string name="time">0:15</string>
+    <string name="count"> | </string>
+    <string name="next_question">Следующий вопрос</string>
+    <string name="finish">Завершить</string>
+    <string name="percent">0%</string>
+    <string name="result_test">Результаты теста</string>
+    <string name="count_answer_correct">Количество верных ответов:</string>
+    <string name="count_answer_wrong">Количество неверных ответов:</string>
+    <string name="count_answer_time_finish">Количество неполученных ответов:</string>
+    <string name="again">Заново</string>
+    <string name="menu">Главное меню</string>
+    <string name="check">Проверить</string>
+    <string name="correct_answer_print">Правильный ответ!</string>
+    <string name="correct_wrong_print">Неправильный ответ!</string>
+    <string name="inputTest">Введите название жеста…</string>
+    <string name="test_name_title">Название жеста:</string>
+    <string name="test_print_title">Название жеста:</string>
+    <string name="Category">Категория:</string>
+    <string name="time_up">Время истекло!</string>
+    <string name="exit">Покинуть?</string>
+    <string name="text_exit">Если вы покинете тест, то результаты будут потеряны. Вы действительно хотите выйти?</string>
+    <string name="resume">Продолжить</string>
+    <string name="level_up">Ваш уровень повышен!</string>
+
+    <string name="back">Назад</string>
+    <string name="yes">Да</string>
+    <string name="Test_format">Формат теста</string>
+    <string name="Quiz">Викторина</string>
+    <string name="Choose_an_answer">Выберите ответ</string>
+    <string name="Write_an_answer">Напишите ответ</string>
+    <string name="Description_of_the_image">Описание изображения</string>
+    <string name="Description_test_1">В данном тесте, предоставлено визуализация жеста, вам будет предложено четыре варианта ответа, нужно выбрать верный.\nВремя на каждый вопрос ограничено.\nВы уверены, что хотите начать этот тест?</string>
+    <string name="Description_test_2">В данном тесте, предоставлено название жеста, вам будет предложено два варианта визуализации, нужно выбрать верный.\nВремя на каждый вопрос ограничено.\nВы уверены, что хотите начать этот тест?</string>
+    <string name="Description_test_3">В данном тесте, предоставлено визуализация жеста, вам нужно ввести ответ самостоятельно.\nВремя на каждый вопрос ограничено.\nВы уверены, что хотите начать этот тест?</string>
+
+    <string name="Description_search">В разделе "Словарь", вы можете найти жест по названию или по категории.\nДля этого достаточно, ввести их в поле поиска.\nНапример: А (Алиппе)</string>
+
+    <string name="ok">Хорошо</string>
+    <string name="Description_hints">На экране отображается карточка жеста и его описания.\nДля просмотра следующего жеста нажмите на экран и передвигайте палец справа налево, а для просмотра предыдущего жеста, слева направо.</string>
+    <string name="Hints">Подсказка</string>
+    <!-- Levels -->
+
+    <string name="error_loading_user">Ошибка загрузки данных</string>
+    <string name="email_exists">Такая почта уже существует</string>
+    <string name="weak_password">Слабый пароль</string>
+    <string name="database_error">Ошибка базы данных</string>
+
+    <string name="user_not_found">Пользователь не найден</string>
+    <string name="failed_login">Сбои при входе</string>
+
+    <string name="topic_locked">Тема заблокирована</string>
+
+    <string name="topic_Alphabet">Алфавит</string>
+    <string name="topic_Numbers">Числа</string>
+    <string name="topic_Family">Семья</string>
+    <string name="topic_Pronouns">Местоимения</string>
+    <string name="topic_Question_words">Вопросительные слова</string>
+    <string name="topic_Basic_verbs">Базовые глаголы</string>
+    <string name="topic_Greetings">Приветствия</string>
+
+    <string name="test_quiz">Тест</string>
+    <string name="test_quiz_desc">Проверка знаний жестов</string>
+    <string name="qualifying_tests">Выберите тест</string>
+    <string name="test_choice">Выбор ответа</string>
+    <string name="test_choice_desc">Выберите правильный жест</string>
+    <string name="test_input">Ввод ответ</string>
+    <string name="test_input_desc">Напишите название жеста</string>
+    <string name="attempts_print">Попытки</string>
+    <string name="search_by_namе">Поиск по названию</string>
+    <string name="search_by_category">Поиск по категории</string>
+    <string name="no_available_themes">Нет доступных тем</string>
+    <string name="theme_not_found">Ошибка: тема не найдена</string>
+    <string name="no_data_available">Нет данных</string>
+
+    <string name="no_gestures_found">Жесты не найдены</string>
+    <string name="download_error">Ошибка загрузки</string>
+    <string name="not_enough_data">Недостаточно жестов для этого теста</string>
+    <string name="Mode_life">Быт и окружение</string>
+    <string name="camera">Камера</string>
+
+    <string name="gesture_hello">привет</string>
+    <string name="gesture_bye">пока</string>
+    <string name="gesture_count">считать</string>
+    <string name="gesture_zero">ноль</string>
+    <string name="gesture_one">1 (один)</string>
+    <string name="gesture_two">2 (два)</string>
+    <string name="gesture_three">3 (три)</string>
+    <string name="gesture_four">4 (четыре)</string>
+    <string name="gesture_five">5 (пять)</string>
+    <string name="gesture_six">6 (шесть)</string>
+    <string name="gesture_seven">7 (семь)</string>
+    <string name="gesture_eight">8 (восемь)</string>
+    <string name="gesture_nine">9 (девять)</string>
+
+    <string name="camera_permission_required">Требуется разрешение камеры</string>
+    <string name="connecting...">🟡 Соединение...</string>
+    <string name="connected">🟢 Подключен</string>
+    <string name="disconnected">🔴 Разрыв соединения</string>
+    <string name="error_camera">Ошибка</string>
+    <string name="show">Покажи:</string>
+    <string name="clear">Очистить</string>
+    <string name="undo">Удалить</string>
+    <string name="switch_camera">Повернуть</string>
+    <string name="test_recognition">Распознавание</string>
+    <string name="test_recognition_desc">Распознавание жеста с камерой</string>
+
+</resources>
